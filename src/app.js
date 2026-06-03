@@ -83,6 +83,3 @@ module.exports = app
 
 
 // module.exports = connectDB
-
-RwHAWP3cOQrRxhyD
-mongodb+srv://complete_backend:RwHAWP3cOQrRxhyD@cluster0.iinvb4v.mongodb.net/
